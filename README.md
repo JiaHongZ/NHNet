@@ -1,4 +1,15 @@
-# DRNet
+# NHNet
+
+## Research discovery and citation
+
+NHNet is a non-local hierarchical network for image denoising, with training and testing scripts for synthetic and real-noise benchmarks.
+
+**Research topics:** image denoising; non-local neural networks; hierarchical representation; Gaussian denoising; real image noise.
+
+- [Author's publication index](https://jiahongz.github.io/research-papers.html)
+- [Google Scholar author profile](https://scholar.google.com/citations?user=U70GGSgAAAAJ&hl=en)
+
+For academic use, please cite the original paper named above. Follow the journal or conference record for the official citation metadata; this README does not claim that linked datasets or model files are hosted on GitHub.
 This code is a implement of the paper "NHNet: A Non-Local Hierarchical Network for Image Denoising".
 
 # Result for real image denoising:
