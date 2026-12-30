@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If using this code for published research, please cite the associated scholarly publication."
+type: software
+title: "NHNet research implementation"
+repository-code: "https://github.com/JiaHongZ/NHNet"
+preferred-citation:
+  type: article
+  title: "NHNet: A Non-Local Hierarchical Network for Image Denoising"
+  authors:
+    - family-names: "Zhang"
+      given-names: "Jiahong"
+    - family-names: "Cao"
+      given-names: "Lihong"
+    - family-names: "Wang"
+      given-names: "Tian"
+    - family-names: "Fu"
+      given-names: "Wenlong"
+    - family-names: "Shen"
+      given-names: "Weiheng"
+  year: 2022
+  journal: "IET Image Processing"
+  doi: "10.1049/ipr2.12499"
+  url: "https://doi.org/10.1049/ipr2.12499"
